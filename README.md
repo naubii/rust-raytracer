@@ -1,6 +1,6 @@
 # rust-raytracer
 
-[![CI](https://github.com/neubauerlukas207-cell/rust-raytracer/actions/workflows/ci.yml/badge.svg)](https://github.com/neubauerlukas207-cell/rust-raytracer/actions/workflows/ci.yml)
+[![CI](https://github.com/naubii/rust-raytracer/actions/workflows/ci.yml/badge.svg)](https://github.com/naubii/rust-raytracer/actions/workflows/ci.yml)
 
 Path tracer v Rustu, který počítá globální osvětlení simulací náhodných cest světla. Umí **matné povrchy, kov, sklo s lomem a Fresnelovým odrazem a plošná světla**, scény zrychluje **BVH stavěnou podle SAH** a pixely počítá **paralelně přes rayon**. Scéna se popisuje v TOML, výstupem je PNG.
 
